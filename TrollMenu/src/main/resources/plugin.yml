@@ -1,0 +1,12 @@
+name: TrollMenu
+version: 1.0.0
+main: com.example.trollmenu.TrollPlugin
+api-version: "26.3"
+commands:
+  troll:
+    description: Open the troll menu
+    usage: /troll [player]
+permissions:
+  troll.use:
+    description: Use the troll menu
+    default: op
